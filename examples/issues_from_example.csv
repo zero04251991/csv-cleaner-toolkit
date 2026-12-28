@@ -1,0 +1,5 @@
+row,column,value,reason
+4,email,chan.taiman@example.com,duplicate_of_row_1
+5,email,not-an-email,invalid_email
+6,phone,123,invalid_phone
+8,signup_date,32/13/2026,invalid_date
